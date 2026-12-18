@@ -1,0 +1,142 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "iXfield Pool",
+        "description": "Melde dich mit deinem iXfield-Konto an.",
+        "data": {
+          "email": "E-Mail",
+          "password": "Passwort",
+          "device": "Geräte-URL oder -ID (optional)"
+        },
+        "data_description": {
+          "device": "Nur nötig, wenn dein Pool nicht automatisch gefunden wird: die Adresse der Geräteseite aus der iXfield-Web-App."
+        }
+      },
+      "device": {
+        "title": "Pool auswählen",
+        "data": {
+          "device": "Pool"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Erneut anmelden",
+        "description": "Das Passwort für {email} wird nicht mehr akzeptiert.",
+        "data": {
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "E-Mail oder Passwort sind falsch.",
+      "cannot_connect": "Die iXfield-Cloud ist nicht erreichbar oder liefert keine Geräteliste. Gib notfalls die Geräte-URL an.",
+      "no_devices": "In diesem Konto wurde kein Gerät gefunden. Gib die Geräte-URL an.",
+      "device_not_found": "Dieses Gerät ist mit dem Konto nicht lesbar."
+    },
+    "abort": {
+      "already_configured": "Dieser Pool ist bereits eingerichtet.",
+      "reauth_successful": "Die Anmeldung wurde erneuert."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "online": {
+        "name": "Verbindung"
+      },
+      "problem": {
+        "name": "Störung"
+      }
+    },
+    "climate": {
+      "heating": {
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "silent": "Silent",
+              "normal": "Normal",
+              "boost": "Boost"
+            }
+          }
+        }
+      }
+    },
+    "light": {
+      "lights": {
+        "name": "Beleuchtung"
+      }
+    },
+    "number": {
+      "cooling_start": {
+        "name": "Kühltemperatur"
+      }
+    },
+    "switch": {
+      "filtration": {
+        "name": "Umwälzpumpe"
+      },
+      "counterflow": {
+        "name": "Gegenstrom"
+      }
+    },
+    "sensor": {
+      "water_temperature": {
+        "name": "Wassertemperatur"
+      },
+      "return_temperature": {
+        "name": "Rücklauftemperatur"
+      },
+      "outside_temperature": {
+        "name": "Außentemperatur"
+      },
+      "ambient_temperature": {
+        "name": "Raumtemperatur"
+      },
+      "ph": {
+        "name": "pH"
+      },
+      "ph_setpoint": {
+        "name": "pH-Sollwert"
+      },
+      "orp": {
+        "name": "Redox"
+      },
+      "orp_setpoint": {
+        "name": "Redox-Sollwert"
+      },
+      "salinity": {
+        "name": "Salinität"
+      },
+      "chlorinator_output": {
+        "name": "Elektrolyse"
+      },
+      "heater_power": {
+        "name": "Wärmepumpenleistung"
+      },
+      "agent_a_remaining": {
+        "name": "Restmenge pH-Minus"
+      },
+      "heater_state": {
+        "name": "Heizstatus",
+        "state": {
+          "heating": "Heizen",
+          "cooling": "Kühlen",
+          "standby": "Standby"
+        }
+      },
+      "signal": {
+        "name": "Signalpegel"
+      },
+      "connection_type": {
+        "name": "Internetverbindung",
+        "state": {
+          "wifi": "WLAN",
+          "ethernet": "LAN",
+          "mobile": "Mobilfunk"
+        }
+      },
+      "active_schedule": {
+        "name": "Aktiver Zeitplan"
+      }
+    }
+  }
+}

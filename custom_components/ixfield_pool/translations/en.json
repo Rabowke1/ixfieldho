@@ -1,0 +1,142 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "iXfield Pool",
+        "description": "Sign in with your iXfield account.",
+        "data": {
+          "email": "Email",
+          "password": "Password",
+          "device": "Device URL or ID (optional)"
+        },
+        "data_description": {
+          "device": "Only needed if your pool is not found automatically: the address of the device page in the iXfield web app."
+        }
+      },
+      "device": {
+        "title": "Select pool",
+        "data": {
+          "device": "Pool"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "The password for {email} is no longer accepted.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Email or password is incorrect.",
+      "cannot_connect": "The iXfield cloud cannot be reached or returned no device list. Enter the device URL if needed.",
+      "no_devices": "No device was found in this account. Enter the device URL.",
+      "device_not_found": "This device cannot be read with this account."
+    },
+    "abort": {
+      "already_configured": "This pool is already configured.",
+      "reauth_successful": "Sign-in was renewed."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "online": {
+        "name": "Connection"
+      },
+      "problem": {
+        "name": "Problem"
+      }
+    },
+    "climate": {
+      "heating": {
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "silent": "Silent",
+              "normal": "Normal",
+              "boost": "Boost"
+            }
+          }
+        }
+      }
+    },
+    "light": {
+      "lights": {
+        "name": "Lights"
+      }
+    },
+    "number": {
+      "cooling_start": {
+        "name": "Cooling start temperature"
+      }
+    },
+    "switch": {
+      "filtration": {
+        "name": "Circulation pump"
+      },
+      "counterflow": {
+        "name": "Counterflow"
+      }
+    },
+    "sensor": {
+      "water_temperature": {
+        "name": "Water temperature"
+      },
+      "return_temperature": {
+        "name": "Return water temperature"
+      },
+      "outside_temperature": {
+        "name": "Outside temperature"
+      },
+      "ambient_temperature": {
+        "name": "Ambient temperature"
+      },
+      "ph": {
+        "name": "pH"
+      },
+      "ph_setpoint": {
+        "name": "pH setpoint"
+      },
+      "orp": {
+        "name": "Redox"
+      },
+      "orp_setpoint": {
+        "name": "Redox setpoint"
+      },
+      "salinity": {
+        "name": "Salinity"
+      },
+      "chlorinator_output": {
+        "name": "Chlorinator output"
+      },
+      "heater_power": {
+        "name": "Heat pump power"
+      },
+      "agent_a_remaining": {
+        "name": "pH minus remaining"
+      },
+      "heater_state": {
+        "name": "Heater state",
+        "state": {
+          "heating": "Heating",
+          "cooling": "Cooling",
+          "standby": "Standby"
+        }
+      },
+      "signal": {
+        "name": "Signal level"
+      },
+      "connection_type": {
+        "name": "Internet connection",
+        "state": {
+          "wifi": "Wi-Fi",
+          "ethernet": "LAN",
+          "mobile": "Mobile"
+        }
+      },
+      "active_schedule": {
+        "name": "Active schedule"
+      }
+    }
+  }
+}

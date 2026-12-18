@@ -1,0 +1,73 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "problem": {
+        "default": "mdi:pool",
+        "state": {
+          "on": "mdi:alert"
+        }
+      }
+    },
+    "climate": {
+      "heating": {
+        "default": "mdi:pool-thermometer"
+      }
+    },
+    "light": {
+      "lights": {
+        "default": "mdi:lightbulb-multiple"
+      }
+    },
+    "number": {
+      "cooling_start": {
+        "default": "mdi:snowflake-thermometer"
+      }
+    },
+    "switch": {
+      "filtration": {
+        "default": "mdi:pump"
+      },
+      "counterflow": {
+        "default": "mdi:waves-arrow-right"
+      }
+    },
+    "sensor": {
+      "ph": {
+        "default": "mdi:ph"
+      },
+      "ph_setpoint": {
+        "default": "mdi:ph"
+      },
+      "orp": {
+        "default": "mdi:flash-triangle-outline"
+      },
+      "orp_setpoint": {
+        "default": "mdi:flash-triangle-outline"
+      },
+      "salinity": {
+        "default": "mdi:shaker-outline"
+      },
+      "chlorinator_output": {
+        "default": "mdi:molecule"
+      },
+      "heater_power": {
+        "default": "mdi:heat-pump-outline"
+      },
+      "agent_a_remaining": {
+        "default": "mdi:bottle-tonic-outline"
+      },
+      "heater_state": {
+        "default": "mdi:heat-wave"
+      },
+      "signal": {
+        "default": "mdi:signal"
+      },
+      "connection_type": {
+        "default": "mdi:lan-connect"
+      },
+      "active_schedule": {
+        "default": "mdi:calendar-clock"
+      }
+    }
+  }
+}

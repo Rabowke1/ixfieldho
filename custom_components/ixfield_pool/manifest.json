@@ -1,0 +1,12 @@
+{
+  "domain": "ixfield_pool",
+  "name": "iXfield Pool",
+  "codeowners": ["@Rabowke1"],
+  "config_flow": true,
+  "documentation": "https://github.com/Rabowke1/ixfieldho",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Rabowke1/ixfieldho/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

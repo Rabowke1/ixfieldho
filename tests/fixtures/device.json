@@ -1,0 +1,294 @@
+{
+  "live": {
+    "liveDeviceData": {
+      "operatingValues": [
+        {
+          "type": "NUMBER",
+          "name": "poolTempWithSettings",
+          "value": "20.6",
+          "desiredValue": "24",
+          "options": {
+            "unit": "TEMP_CELSIUS",
+            "min": 0,
+            "max": 40,
+            "step": 0.5,
+            "digits": 1
+          },
+          "settable": true
+        },
+        {
+          "type": "NUMBER",
+          "name": "targetORP",
+          "value": "730",
+          "desiredValue": "700",
+          "options": {
+            "digits": 0,
+            "min": 100,
+            "max": 800,
+            "step": 10
+          },
+          "settable": true
+        },
+        {
+          "type": "NUMBER",
+          "name": "targetpH",
+          "value": "7.2",
+          "desiredValue": "7.2",
+          "options": {
+            "min": 5,
+            "max": 8,
+            "step": 0.05,
+            "digits": 2,
+            "minVisible": 4.5,
+            "maxVisible": 8.5
+          },
+          "settable": true
+        },
+        {
+          "type": "NUMBER",
+          "name": "remainingAgentA",
+          "value": "7.41",
+          "desiredValue": null,
+          "options": {
+            "unit": "LITER",
+            "min": 0,
+            "max": 60,
+            "step": 0.1,
+            "digits": 1
+          },
+          "settable": true
+        },
+        {
+          "type": "NUMBER",
+          "name": "salinity",
+          "value": "0.56",
+          "desiredValue": null,
+          "options": {
+            "unit": "PERCENT",
+            "digits": 2,
+            "minVisible": 0.1,
+            "maxVisible": 1.2
+          },
+          "settable": false
+        },
+        {
+          "type": "NUMBER",
+          "name": "chlorinatorOutputClPercent",
+          "value": "0",
+          "desiredValue": null,
+          "options": {
+            "digits": 0,
+            "unit": "PERCENT"
+          },
+          "settable": false
+        },
+        {
+          "type": "NUMBER",
+          "name": "outsideTemperature",
+          "value": "3",
+          "desiredValue": null,
+          "options": {
+            "unit": "TEMP_CELSIUS",
+            "digits": 1
+          },
+          "settable": false
+        },
+        {
+          "type": "NUMBER",
+          "name": "signal",
+          "value": "90",
+          "desiredValue": null,
+          "options": {
+            "unit": "PERCENT",
+            "digits": 0
+          },
+          "settable": false
+        },
+        {
+          "type": "NUMBER",
+          "name": "heaterStatePercent",
+          "value": "100",
+          "desiredValue": null,
+          "options": {
+            "unit": "PERCENT",
+            "digits": 0
+          },
+          "settable": false
+        },
+        {
+          "type": "ENUM",
+          "name": "heaterMode",
+          "value": "HEATING",
+          "desiredValue": null,
+          "options": {
+            "values": [
+              {
+                "value": "COOLING",
+                "label": "Kühlung"
+              },
+              {
+                "value": "HEATING",
+                "label": "Heizung"
+              },
+              {
+                "value": "STANDBY",
+                "label": "Standby"
+              }
+            ]
+          },
+          "settable": false
+        },
+        {
+          "type": "ENUM",
+          "name": "targetHeaterMode",
+          "value": "HEATING",
+          "desiredValue": "HEATING",
+          "options": {
+            "values": [
+              {
+                "value": "COOLING",
+                "label": "Nur Kühlen"
+              },
+              {
+                "value": "HEATING",
+                "label": "Nur Heizen"
+              },
+              {
+                "value": "AUTO",
+                "label": "Heizung / Kühlung"
+              },
+              {
+                "value": "DISABLED",
+                "label": "Getrennt"
+              }
+            ]
+          },
+          "settable": true
+        },
+        {
+          "type": "NUMBER",
+          "name": "startCoolingTemp",
+          "value": "35",
+          "desiredValue": null,
+          "options": {
+            "unit": "TEMP_CELSIUS",
+            "min": 20,
+            "max": 36,
+            "step": 0.5,
+            "digits": 1
+          },
+          "settable": true
+        },
+        {
+          "type": "ENUM",
+          "name": "heaterMaxPowerLevel",
+          "value": "NORMAL",
+          "desiredValue": "NORMAL",
+          "options": {
+            "values": [
+              {
+                "value": "SILENT",
+                "label": "Silent"
+              },
+              {
+                "value": "NORMAL",
+                "label": "Normal"
+              },
+              {
+                "value": "BOOST",
+                "label": "Boost"
+              }
+            ]
+          },
+          "settable": true
+        },
+        {
+          "type": "NUMBER",
+          "name": "returnWaterTemperature",
+          "value": "21.2",
+          "desiredValue": null,
+          "options": {
+            "unit": "TEMP_CELSIUS",
+            "digits": 1
+          },
+          "settable": false
+        },
+        {
+          "type": "ENUM",
+          "name": "connectionType",
+          "value": "wifi",
+          "desiredValue": null,
+          "options": {
+            "values": [
+              {
+                "value": "mobile",
+                "label": "M2M-Mobilfunk"
+              },
+              {
+                "value": "wifi",
+                "label": "WLAN"
+              },
+              {
+                "value": "ethernet",
+                "label": "LAN"
+              }
+            ]
+          },
+          "settable": false
+        },
+        {
+          "type": "NUMBER",
+          "name": "ambientTemperature",
+          "value": "18",
+          "desiredValue": null,
+          "options": {
+            "digits": 1,
+            "unit": "TEMP_CELSIUS"
+          },
+          "settable": false
+        }
+      ],
+      "controls": [
+        {
+          "type": "TOGGLE",
+          "name": "filtrationState",
+          "value": "true",
+          "desiredValue": null,
+          "options": {},
+          "settable": true
+        },
+        {
+          "type": "TOGGLE",
+          "name": "auxCounterflowState|aux13Output",
+          "value": "false",
+          "desiredValue": null,
+          "options": {},
+          "settable": true
+        },
+        {
+          "type": "TOGGLE",
+          "name": "auxRGBLightsState|aux12Output",
+          "value": "false",
+          "desiredValue": null,
+          "options": {},
+          "settable": true
+        }
+      ]
+    }
+  },
+  "info": {
+    "name": "Pool",
+    "customName": null,
+    "controller": "000-000-000",
+    "connectionStatus": "ONLINE",
+    "thingType": {
+      "businessName": "Pool controller"
+    },
+    "eventDetectionPoints": []
+  },
+  "schedule": {
+    "activeTimeSchedule": {
+      "name": "Sommer"
+    }
+  }
+}
